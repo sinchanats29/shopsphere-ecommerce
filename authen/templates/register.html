@@ -1,0 +1,29 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+<div class="login" >
+
+    <form action="" method="POST" >
+        {% csrf_token %}
+        <h2>Register</h2>
+
+        <label for="">Name</label>
+        <input type="text" name="name" >
+
+
+        <label for="">Email</label>
+        <input type="text" name="email" >
+
+        <label for="">Username</label>
+        <input type="text" name="username" >
+
+        <label for="">Password</label>
+        <input type="password" name="password" >
+
+        <input type="submit" value="Register" >
+
+    </form>
+
+</div>
+{% endblock content %}
